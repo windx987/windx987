@@ -1,34 +1,33 @@
-# 👋 Hey, I'm Teerawat
+#👋 Hi, I'm Teerawat
 
-### ML/AI Engineer · Computer Vision · LLMs · Deep Learning
-
-> Building AI systems that turn **research into practical, production-ready solutions.**
-
-I'm an **ML/AI Engineer with 4 years of experience** working across:
-
-* 🧠 Deep Learning & Transformer Architectures
-* 👁️ Computer Vision & OCR
-* 🤖 LLMs & NLP
-* 🎙️ Speech AI
-* ⚡ GPU & Distributed Computing
-* 🚀 AI Systems & Deployment
-
+### ML/AI Engineer
+I've been working in AI for around 4 years, mostly on **Deep Learning, Computer Vision, and LLMs**.
 Currently pursuing an **M.S. in Computer Engineering at KMITL**.
 
----
+### Things I work with
 
-## 🧰 Tech Stack
+* Computer Vision / OCR
+* LLMs / NLP
+* Deep Learning
+* Transformer models
+* GPU / multi-GPU training
+* Distributed training / SLURM
+* Model deployment and AI infrastructure
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,linux,docker,git,github,aws,kubernetes" />
+### Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,cpp,linux,docker,git,github" />
 </p>
 
-**AI / ML**
+<p>
+  PyTorch · Transformers · CUDA · OpenCV · SLURM · LLMs · OCR
+</p>
 
-`PyTorch` `Transformers` `CUDA` `OpenCV` `LLMs` `OCR`
+### Currently
 
-**Infrastructure**
+Mostly working on **LLMs, Computer Vision, OCR, and efficient AI models**.
 
-`Docker` `Linux` `SLURM` `Multi-GPU` `CI/CD`
+I also like reading new papers and implementing ideas that look interesting.
 
 ---
