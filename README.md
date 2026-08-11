@@ -1,4 +1,6 @@
-# Hi, I'm Teerawat
+# 👋 Hi, I'm Teerawat
+
+---
 
 ### ML/AI Engineer
 
